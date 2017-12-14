@@ -1,5 +1,5 @@
-## Home
-## Krypto.exe Documentation
-## New Functions Documentation
-## Technical Manual
-## User Manual
+### Home
+### Krypto(old) Features
+### Aadvark(new) Features
+### Technical Manual
+### User Manual
