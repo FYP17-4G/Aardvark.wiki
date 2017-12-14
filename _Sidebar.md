@@ -1,5 +1,5 @@
-test
-test
-test
-yohoho
-bink's sake
+Home
+Krypto.exe Documentation
+New Functions Documentation
+Technical Manual
+User Manual
