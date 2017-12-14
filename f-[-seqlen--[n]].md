@@ -69,8 +69,8 @@ s   27
 ---
 
 ### See Also:
-frequencyAnalysis()
-frequencyAnalysis(seqlen)
-frequencyAnalysis(seqlen, n)
+frequencyAnalysis() <br>
+frequencyAnalysis(seqlen)<br>
+frequencyAnalysis(seqlen, n)<br>
 
 ***
