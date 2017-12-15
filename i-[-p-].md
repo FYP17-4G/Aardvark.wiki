@@ -40,6 +40,8 @@ IC of 1st row = ( 0 + 0 + 0 + 0 + 0 + 0 ) = 2/42 = 0.04761904761
 Average IC = 2/42 = 0.04761904761
 ```
 
+<br> 
+
 ## Input
 ### p
 **Optional** argument. Expects **integer** that denotes the number of periods to calculate, or the number of rows to sort characters into
