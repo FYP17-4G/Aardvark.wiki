@@ -1,11 +1,11 @@
 > Transpose the text by perm of keyword. e.g. T 4,5,2,3,1
 
-The 'T' command in Krypto allows encrypt the original text via  **Periodic Transposition**, where characters are split into blocks, the re-arranged according to the permutations described by either the permutation or key (whichever is being provided). 
+The 'T' command in Krypto allows encrypt the original text via  **Periodic Transposition**, where characters are split into blocks, the re-arranged according to the permutations described by either the permutation or key (whichever is being provided). The 'T' command also accepts '-' as an argument before the perm or key to run the decryption algorithm.
 
 The output of the 'T' command is shown with a block length of 5, possibly requiring users to use the 'l' command display the output in a more meaningful way.
 
 ## Example
-Consider the following text, where the key is "never"
+Consider the encryption of the following text, where the key is "never"
 ```
 Jack and Jill ran up the hill
 ```
