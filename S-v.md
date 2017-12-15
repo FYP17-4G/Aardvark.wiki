@@ -1,6 +1,4 @@
-## Viginere Cipher
-
-Under the commands 'S -v <key>' and 'S - -v', Krypto provides users with the means of encrypting their original text with the Viginere Cipher.
+Under the commands 'S -v <key>' and 'S - -v', Krypto provides users with the means of encrypting their original text with the **Viginere Cipher**.
 
 The algorithm performs encryption by performing modulo addition on the value of each plaintext character with the  corresponding value of the character in the key, where the key is repeated to provide enough characters.
 
