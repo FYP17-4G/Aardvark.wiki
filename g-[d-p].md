@@ -1,11 +1,11 @@
 
 > *print the frequency distribution graph of letters*
 
-By default (without any additional arguments) *g* displays a graph based on the how frequently characters appear throughout the modified text. However, users can choose to define the distance (d) and the period (p) to show a graph of how frequently characters within those boundaries occur.
+By default (without any additional arguments) *g* displays a graph based on the how frequently characters appear throughout the modified text. However, users can choose to define the distance (*d*) and the period (*p*) to show a graph of how frequently characters within those boundaries occur.
 
 <br>
 
-
+## Example
 **Consider the following text, under the command 'g 2 4'**
 
 ```
@@ -40,7 +40,8 @@ If distance d is larger than the period, it modulo is applied to distance.
 
 ### p
 Expects an **integer** that describes which the number of rows in which to sort characters in the modified string.
-Using umbers than are less than or equal to zero as the period will result in error.
+Using numbers than are less than or equal to zero as the period will result in error.
+
 <br>
 
 ## Sample Usage
