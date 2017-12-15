@@ -2,7 +2,7 @@
 
 This function calculates the index of coincidence (IC) of the entire modified text. By stating the period, p, Krypto will calculate the IC of every period, as well as calculate the average IC of all the periods.
 
-## Calculation
+
 ### The formula for calculating IC used is as follows:
 ```
 IC of A = (freqA / stringLength) * ((freqA - 1) / (stringLength-1)) <br>
