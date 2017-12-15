@@ -1,0 +1,1 @@
+> Transpose text by perm of keyword. e.g. T 4,5,2,3,1
