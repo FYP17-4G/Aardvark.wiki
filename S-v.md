@@ -26,6 +26,17 @@ It might be useful to note that these commands do not produce any output (error 
 1.  Increase i by 1 
 1.  Repeat Steps 2 - 6 as long as i is no longer less than the length of the plaintext
 
+For example
+To perform encryption on the plaintext  "Cows go moo" under they key "dog"
+
+| PT Char         | C  |
+| PT Char Value   | 2  |
+| Key Char        | d  |
+| Key Char Value  | 3  |
+| CT Char         | f  |
+| CT Char Value   | 5  |
+
+
 <br>
 
 *To keep this article short, the decryption algorithm will not be included as it is simply the reverse of the encryption algorithm*
