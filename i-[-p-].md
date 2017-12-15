@@ -54,7 +54,7 @@ Average IC = 2/42 = 0.04761904761
 IC = 0.065
 Average = 0.065
 ```
-
+<br>
 
 ### IC if period is 3
 ```
