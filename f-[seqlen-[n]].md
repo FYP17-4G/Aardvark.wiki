@@ -26,11 +26,13 @@ We now generate a table containing each sequence, and the number of times they o
 | d | 1 |
 | r | 1 | 
 
-We now output only 2 (defined by n) entries, starting from the sequences with the highest frequency of occurrence
+Finally we produce the output by showing only 2 (defined by n) entries, starting from the sequences with the highest frequency of occurrence
 ```
 a  4
 b  3
 ```
+<br>
+
 ## Input:
 
 ### seqlen*
