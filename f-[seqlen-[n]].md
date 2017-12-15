@@ -10,6 +10,27 @@ Users can also choose to provide a second integer (n), that limits the number of
 
 <br>
 
+## Example
+**Consider the following text, where the seqlen = 1 and n = 2**
+```
+Abba Kadabra
+```
+We now generate a table containing each sequence, and the number of times they occur
+
+| Sequence | Frequency |
+| --- | --- |
+| a | 4 |
+| b | 3 |
+| A | 1 |
+| K | 1 |
+| d | 1 |
+| r | 1 | 
+
+We now output only 2 (defined by n) entries, starting from the sequences with the highest frequency of occurrence
+```
+a  4
+b  3
+```
 ## Input:
 
 ### seqlen*
