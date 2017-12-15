@@ -16,8 +16,8 @@ Where **freqA** is the number of times the character **'A'** (case-insensitive) 
 
 <br>
 
-#### Example
-If p = 2, and modified text = "Animals are cute"
+## Example
+Consider the following text "Animals are cute", and where the period is 2.
 ```
 0th row: A  i  a  s  r  c  t
 1st row: n  m  l  a  e  u  e
