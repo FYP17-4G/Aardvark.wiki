@@ -68,7 +68,7 @@ in  10
 re  9
 an  8
 ```
-### No arguments (bad case)
+### No arguments
 ```
 -> f
 Usage: f [seqlen [num]]
@@ -77,7 +77,6 @@ Usage: f [seqlen [num]]
 ### Non-integer arguments (Output identical to 'f 1')\*\*
 ```
 -> f a b
--> f 1
 e   35
 t   35
 a   33
