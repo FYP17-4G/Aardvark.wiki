@@ -45,11 +45,11 @@ Expects a **String** containing only characters. Krypto removes all duplicate ch
 -> p
 What does this all mean
 
--> S -g secret
+-> S -g SecrEt
 -> p
 Gbsp mouk pbik scc dusj
 
--> S - -g
+-> S - -g SecrEt
 -> p
 What does this all mean
 ```
