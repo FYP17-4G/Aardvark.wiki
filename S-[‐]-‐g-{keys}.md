@@ -3,7 +3,7 @@ To determine which ciphertext characters to use, Krypto removes all duplicate ch
 
 For example, consider the text "What does this all mean", under the key "secrEt" (case-insensitive)
 
-To generate the list of transformations, we first remove all duplicate characters from the key.
+To generate the list of transformations, we ACfirst remove all duplicate characters from the key.
 ```
 Original     :  S  e  c  r  E  t
 No duplicates:  S  e  c  r  t     <- 'E' has already occured, so it is removed
@@ -27,6 +27,7 @@ We now form a table to match each character in the alphabet with the output of t
 Plaintext Character : a  b  c  d  e  f  g  h  i  j  k  l  m  n  o  p  q  r  s  t  u  v  w  x  y  z
 Substitute Character: S  a  h  m  u  z  e  b  i  n  v  c  d  j  o  w  r  f  k  p  x  t  g  l  q  y
 
+
 Plaintext : What does this all mean
 Ciphertext: Gbsp mouk pbik scc dusj
 ```
@@ -44,11 +45,11 @@ Expects a **String** containing only characters. Krypto removes all duplicate ch
 -> p
 What does this all mean
 
--> S -v secret
+-> S -g secret
 -> p
 Gbsp mouk pbik scc dusj
 
--> S - -v
+-> S - -g
 -> p
 What does this all mean
 ```
@@ -56,16 +57,18 @@ What does this all mean
 ### Bad Cases
 #### No key specified
 ```
--> S -v
--> S - -v
+-> S -g
+-> S - -g
 Usage: S [-] -[gvbB] {keys}
 ```
 #### Invalid characters in key
 Throw a warning stating the first invalid character
 ```
--> S -v 0ABC
--> S - -v B0$$
+-> S -g ABC0123
 Invalid character 0
+
+-> S - -g B@12
+Invalid character @
 ```
 
 
