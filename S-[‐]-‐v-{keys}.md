@@ -8,11 +8,11 @@ It might be useful to note that these commands do not produce any output (error 
 ### Commands
 **Encryption**
 ```
--> S -v <key>
+-> S -v {key}
 ```
 **Decryption**
 ```
--> S - -v <key>
+-> S - -v {key}
 ```
 <br>
 
@@ -27,14 +27,17 @@ It might be useful to note that these commands do not produce any output (error 
 1.  Repeat Steps 2 - 6 as long as i is no longer less than the length of the plaintext
 
 For example
-To perform encryption on the plaintext  "Cows go moo" under they key "dog"
+Consider the text "Cats go moo", under the key "Doggy":
 
-| PT Char         | C  |
-| PT Char Value   | 2  |
-| Key Char        | d  |
-| Key Char Value  | 3  |
-| CT Char         | f  |
-| CT Char Value   | 5  |
+| Char/Val |     |     |     |     |     |     |     |     |     |     |     |
+| ---      | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PT Char  |  C  |  a  |  t  |  s  |     |  g  |  o  |     |  m  |  o  |  o  |
+| PT Val   |  2  |  0  |  19 |  18 |     |  6  |  14 |     |  12 |  4  |  14 |
+| Key Char |  d  |  o  |  g  |  g  |     |  y  |  d  |     |  o  |  g  |  g  |
+| K Val    |  3  |  14 |  6  |  6  |     |  25 |  3  |     |  14 |  6  |  6  |
+| CT Char  |  F  |  O  |  Z  |  Y  |     |  F  |  R  |     |  A  |  K  |  U  |
+| CT Val   |  5  |  14 |  25 |  24 |     |  5  |  17 |     |  0  |  10 |  20 |
+
 
 
 <br>
