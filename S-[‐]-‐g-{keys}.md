@@ -18,7 +18,8 @@ m  n  o  p  q
 u  v  w  x  y  <- 'r', 's', and 't' are already used 
 z
 
-Output: S  a  h  m  u  z     e  b  i  n  v     c  r  d  j  o  w     r  f  k  p  x     t  g  l  q  y
+Output: 
+S  a  h  m  u  z     e  b  i  n  v     c  r  d  j  o  w     r  f  k  p  x     t  g  l  q  y
 ```
 
 We now form a table to match each character in the alphabet with the output of the rectangle, and substitute each character in the plaintext with its corresponding substitution to get the ciphertext.
