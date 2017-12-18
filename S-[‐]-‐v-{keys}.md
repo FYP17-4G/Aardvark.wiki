@@ -16,8 +16,7 @@ It might be useful to note that these commands do not produce any output (error 
 1.  Increase i by 1 
 1.  Repeat Steps 2 - 6 as long as i is no longer less than the length of the plaintext
 
-For example
-Consider the text "Cats go moo", under the key "Doggy":
+For example,consider the text following text, "Cats go moo", under the key "Doggy":
 
 | Char/Val |     |     |     |     |     |     |     |     |     |     |     |
 | ---      | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
