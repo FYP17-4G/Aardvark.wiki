@@ -25,7 +25,8 @@ Finally, we subtract (modulo 26) the value of plaintext and from the value of th
 Key       :  18 4  2  17   4  19 18 4    2  17 4  19   18 4  2    17 4  19 18
 Plaintext :  22 7  0  19   3  14 4  18   19 7  8  18   0  11 11   12 4  0  13
 Result    :  22 23 2  24   1  5  14 12   9  10 22 1    18 19 17   5  0  19 5
-Ciphertext:  W  x  b  y    b  f  o  m    j  k  w  b    s  t  r    f  a  t  f 
+Ciphertext:  W  x  b  y    b  f  o  m    j  k  w  b    s  t  r    f  a  t  f
+             ^ e.g. 18 - 22 = -4 (mod 26) = 22 -> 'W'
 
 ```
 
