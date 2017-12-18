@@ -4,16 +4,6 @@ The algorithm performs encryption by performing modulo addition on the value of 
 
 It might be useful to note that these commands do not produce any output (error messages aside) and will require users to use a command such as 'p' or 'l' to show changes that have been made by this algorithm.
 
-
-### Commands
-**Encryption**
-```
--> S -v {key}
-```
-**Decryption**
-```
--> S - -v {key}
-```
 <br>
 
 ### Encryption Algorithm
@@ -53,19 +43,18 @@ The Viginere Cipher in Krypto expects  a **string** that contains alphabets. Usi
 
 <br> 
 
-## Usage
-### Encryption and Decryption under the key - 'Aadvark'
+## Sample Usage
+### Encryption and Decryption under the key - 'Doggy'
 ```
 -> p
-Animals are cute
+Cats go moo
 
 -> S -v Aadvark
 -> p
-Anlhacc arh xuko
 
 -> S - -v
 -> p
-Animals are cute
+Cats go moo
 ```
 
 ### Bad Cases
@@ -73,7 +62,7 @@ Animals are cute
 ```
 -> S -v
 -> S - -v
-Usage: S [-] -[gcbB] {keys}
+Usage: S [-] -[gvbB] {keys}
 ```
 #### Invalid characters in key
 Throw a warning stating the first invalid character
@@ -84,4 +73,4 @@ Invalid character 1
 ```
 
 ## See Also
-Viginere() <br>
+Viginere(String key) <br>
