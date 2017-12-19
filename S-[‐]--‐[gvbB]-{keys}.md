@@ -2,27 +2,30 @@
 
 The 'S' command provides users with 4 algorithms of encrypting the original text, as well as their corresponding decryption algorithms to provide 8 possible commands. The possible combinations have been grouped according to their ciphers and  are listed as follows (Click on headers to see detailed explanation of each cipher):
 
-
-**Placeholder! Cipher**
+**Rectangular Key Substitution Cipher**
+The input key is placed in a rectangle before every alphabet and read column by column. The output of the previous computation is used as a substitution table to replace each character in the plaintext.
 ```
-S -g <key>
-S - -g <key>
+S -g {Keys}
+S - -g {Keys}
 ```
 
 **Viginere Cipher**
+An additive cipher where the ciphertext's value is obtained by adding the value of the plaintext from the value of the repeating key (modulo 26)
 ```
-S -v <key>
-S - -v <key>
-```
-
-**Subtraction Cipher**
-```
-S -b <key>
-S - -b <key>
+S -v {Keys}
+S - -v {Keys}
 ```
 
-**Viginere Decryption**
+**Key Subtraction Viginere Cipher**
+Variation of Viginere where the ciphertext's value is obtained by subtracting the value of the plaintext from the value of the repeating key (modulo 26)
 ```
-S -B <key>
-S - -B <key>
+S -b {Keys}
+S - -b {Keys}
+```
+
+**Inverse Viginere Cipher**
+Essentially the Viginere Cipher where the encryption and decryption algorithms are reversed
+```
+S -B {Keys}
+S - -B {Keys}
 ```
