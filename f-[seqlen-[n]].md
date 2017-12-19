@@ -91,8 +91,8 @@ s   27
 ---
 
 ### See Also:
-frequencyAnalysis() <br>
-frequencyAnalysis(seqlen)<br>
-frequencyAnalysis(seqlen, n)<br>
+void frequencyAnalysis() <br>
+void frequencyAnalysis(int seqlen)<br>
+void frequencyAnalysis(int seqlen, int n)<br>
 
 ***
