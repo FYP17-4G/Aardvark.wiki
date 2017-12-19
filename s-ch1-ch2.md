@@ -58,10 +58,9 @@ this all mean
 Error message shows proper formage (usage)
 ```
 -> s t
-Usage: s &lt;char 1&gt; &lt;char 2&gt;
+Usage: s <char 1> <char 2>
 ```
 
-
-
+<br>
 ## See Also:
 substitute(char ch1, char ch2) <br>
