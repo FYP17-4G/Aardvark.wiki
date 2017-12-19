@@ -10,7 +10,7 @@ S -g {Keys}
 S - -g {Keys}
 ```
 
-### [Viginere Cipher] (https://github.com/FYP17-4G/Aardvark/wiki/S-%5B%E2%80%90%5D-%E2%80%90g-%7Bkeys%7D)
+### [Viginere Cipher | https://github.com/FYP17-4G/Aardvark/wiki/S-%5B%E2%80%90%5D-%E2%80%90g-%7Bkeys%7D ]
 An additive cipher where the ciphertext's value is obtained by adding the value of the plaintext from the value of the repeating key (modulo 26)
 ```
 S -v {Keys}
