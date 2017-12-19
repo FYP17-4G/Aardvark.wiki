@@ -38,7 +38,7 @@ this all mean
 ```
 
 ### More than 2 characters
-Krypto takes performs 
+Krypto takes performs substitution based on the first 2 characters it finds
 ```
 -> p
 What does
