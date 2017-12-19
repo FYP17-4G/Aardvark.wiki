@@ -1,6 +1,6 @@
 Krypto.exe is a "Cyptanalysis Workbench" tool written by Dr W Susilo for the DOS and is under the copyright of the University of Wollongong.
 
-In the following pages, we document each of the commands available in Krypto so as to better understand them
+In the following pages (click on the links), we document each of the commands available in Krypto so as to better understand them
 
 | Command | Description |
 | --- | --- |
