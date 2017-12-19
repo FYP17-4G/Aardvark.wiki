@@ -13,10 +13,10 @@ Whxt does this xll mexn
 
 ## Input
 ### ch2
-Expects a **character** (including numbers, symbols, alphabets, etc). ch2 is what krypto will replace all occurences of ch1 with.
+Expects a **character**, where numbers, symbols and alphabets are allowed. ch2 is what krypto will replace all occurences of ch1 with.
 
 ### ch1
-Expects a **character** (including numbers, symbols, alphabets, etc). ch1 is will be replaced by krypto.
+Expects a **character**,  where numbers, symbols and alphabets. ch1 is will be replaced by krypto.
 
 
 ## Sample Usage
