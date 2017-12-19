@@ -1,1 +1,0 @@
-Krypto.exe is a cryptanalysis workbench written by Dr Willy Susilo and is under the copyright of the University of Wollongong. It runs on DOS and will require a program such as DOSBox to run on a modern computer. 
