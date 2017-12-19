@@ -62,5 +62,7 @@ Usage: s <char 1> <char 2>
 ```
 
 <br>
+
 ## See Also:
+
 substitute(char ch1, char ch2) <br>
