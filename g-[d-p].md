@@ -22,8 +22,8 @@ To distribute the characters, we place the first character 'T' in the zero-th ro
 We then select the 2nd row (because the distance, d is 2) and count the number of occurences of each character and produce the the graph:
 
 ```
-*           *                             *
-*  *        *           *           *  *  *        *
+*                                         *
+*  *        *           *           *  *  *        *     *
 a  b  c  d  e  f  g  h  i  j  k  l  m  n  o  p  q  r  s  t  u  v  w  x  y  z
 ```
 
