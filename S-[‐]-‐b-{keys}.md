@@ -68,4 +68,4 @@ Invalid character @
 ```
 
 ## See Also:
-SubtractionViginere(String key) <br>
+KeyMinusPlaintextVigenere(String key) <br>
