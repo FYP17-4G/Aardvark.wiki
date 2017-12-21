@@ -1,5 +1,5 @@
 The 'S -g {key}' provides encryption and decryption under the **Rectangular Key Substitution Cipher**. Categorically, it is a *key-phrase based* , *mono-alphabetic cipher* (each plaintext character is always transformed with its corresponding ciphertext character).
-To determine which ciphertext characters to use, Krypto removes all duplicate characters of the given key before placing the remaining alphabets in the english alphabet in the rectangle before reading column by column (i.e. top to bottom, left to right).
+To determine which ciphertext characters to substitute plaintext characters with, Krypto removes all duplicate characters of the given key before placing the remaining alphabets in the english alphabet in the rectangle before reading column by column (i.e. top to bottom, left to right) .
 
 For example, consider the text "What does this all mean", under the key "secrEt" (case-insensitive)
 
