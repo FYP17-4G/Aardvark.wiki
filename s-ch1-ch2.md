@@ -1,3 +1,5 @@
+
+***
 > substitute ch2 for ch1.
 
 This function substitutes (replaces) all occurences of the character described by &lt;ch2&gt; with &lt;ch1&gt; in the modified text. It should be noted that this function does not produce any output and should be used with display functions such as the ['p' command](https://github.com/FYP17-4G/Aardvark/wiki/p).
@@ -16,7 +18,7 @@ Whxt does this xll mexn
 Expects a **character**, where numbers, symbols and alphabets are allowed. ch2 is what krypto will replace all occurrences of ch1 with.
 
 ### ch1
-Expects a **character**,  where numbers, symbols and alphabets. All occurrences of ch1 is will be replaced by ch2.
+Expects a **character**, which includes numbers, symbols and alphabets. All occurrences of ch1 is will be replaced by ch2.
 
 
 ## Sample Usage
@@ -66,3 +68,7 @@ Usage: s <char 1> <char 2>
 ## See Also:
 
 substitute(char ch1, char ch2) <br>
+
+***
+
+***
