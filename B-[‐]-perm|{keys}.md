@@ -23,7 +23,7 @@ unsort :  n  E  v  e  r
 perm   :  3  1  5  2  4   <- result
 ```
 
-Next, we place the plaintext into the rectangle, from left to write,  where the length of the block is decided by the length of the permutation - in this case, the length is 5. In this process, we also  remove characters that are not alphabets (including whitespace characters).
+Next, we place the plaintext into the rectangle, from left to right,  where the length of the block is decided by the length of the permutation - in this case, the length is 5. In this process, we also  remove characters that are not alphabets (including whitespace characters).
 ```
 Original Text:
 Jack and Jill ran up the hill
