@@ -97,7 +97,7 @@ Perm stands for **permutation** and defines the way characters in a block are re
 ### key
 Expects a **String** that will be converted into a perm by Krypto internally
 
-*When comparing characters for convertion, they are ranked first by whether or not they are in upper case, before being in alphabetical order.*
+*When comparing characters for conversion, they are ranked in alphabetical order, and if there are duplicates, by which character appears first in the string.*
 
 ## Sample Usage
 
