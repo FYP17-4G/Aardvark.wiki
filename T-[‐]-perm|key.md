@@ -64,13 +64,13 @@ Expects a **String** that will be converted into a perm by Krypto internally
 ### Encryption using perm
 ```
 -> T 3,1,5,2,4
-akJac dinlJ rnlua tephh lil
+cJaak Jnldi alurn hphte lil
 ```
 
 ### Decryption using key
 ```
--> T - key
-Jacka ndJil lranu ptheh ill
+-> T - nevEr
+cJaak Jnldi alurn hphte lil
 ```
 
 Bad Cases
@@ -91,5 +91,5 @@ Invalid permutation at %.
 <br>
 
 ## See Also:
-periodicTransposition(int[]) <br>
-periodicTransposition(String key) <br>
+periodicTransposition.encrypt(String key) <br>
+periodicTransposition.decrypt(String key)
