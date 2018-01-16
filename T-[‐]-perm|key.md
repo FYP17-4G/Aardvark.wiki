@@ -41,7 +41,7 @@ Finally use the permutation, which defines how each character in the block shoul
 The first character will be moved to the third place in the block, the second character will be moved to the first position and so on. For the final block, whitespace characters are first used to pad so as to allow re-arranging to happen. These whitespace characters are represented below as underscores ('_') and are removed in the output, causing problems when decrypting the same text.
 ```
 PlainText :  Jacka ndJil lranu ptheh ill
-CipherText:  akJac dinlJ rnlua tephh lil
+CipherText:  cJaak Jnldi alurn hphte lil
 
 
 Block 4: i  l  l  _  _      <- Plaintext
